@@ -1,4 +1,8 @@
-# Video-Aligner
+# Video-Aligner: Reinforcing Video Reasoning with Consistency Rewards from Information Alignment
+
+### TCSVT Journal Submission
+
+**November 30, 2026.** We began preparing a submission to *TCSVT* and expect to complete the submission in December 2026.
 
 ### AAAI 2026 Submission
 
