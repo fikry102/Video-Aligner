@@ -1,0 +1,12 @@
+Video-Aligner
+
+This release adapts trainer code from R1-V and Hugging Face's Open R1/TRL,
+and visual preprocessing code from Qwen's qwen-vl-utils, under Apache-2.0.
+Original notices are retained in the adapted source or reflected in this file.
+
+R1-V: https://github.com/StarsfieldAI/R1-V
+Open R1: https://github.com/huggingface/open-r1
+TRL: https://github.com/huggingface/trl
+Qwen VL utilities: https://github.com/QwenLM/Qwen3-VL/tree/main/qwen-vl-utils
+The prompt and training/evaluation data conventions follow Video-R1:
+https://github.com/tulerfeng/Video-R1
