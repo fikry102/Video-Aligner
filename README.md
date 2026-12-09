@@ -2,9 +2,7 @@
 
 Video-Aligner trains Qwen2.5-VL to reason consistently across an original video and a partially degraded view. It adds two rewards to GRPO. The answer reward measures whether the degraded view preserves enough correct answers across the group. The reasoning reward compares each eligible candidate with its corresponding reference response using a text-only similarity model.
 
-**Authors:** Qiang Lyu, Yuan Ma, Zicong Chen, Jiahao Cui, Chongxiao Wang, Yuanjun Liao, Ying Zhao, and Weiqiang Wang.
-
-[Installation](#installation) · [Training](#training) · [Evaluation](#evaluation) · [Release scope](#release-scope) · [Citation](#citation)
+[Installation](#installation) · [Training](#training) · [Evaluation](#evaluation) · [Release scope](#release-scope)
 
 ## Installation
 
@@ -69,17 +67,6 @@ The evaluator defaults to 32 frames and supports the 16-frame protocol via `--fr
 - The released trainer brings the archived prototype into line with the manuscript's two-view input, independent reasoning reward, and stated hyperparameters. The archived trainer used `0.2` for the reasoning reward and `0.7` for blur, gated the reasoning bonus on the answer group, and passed the degraded video to the reference rollout.
 - The repository provides GRPO training from an existing SFT checkpoint, the scorer service, and evaluation code. The authors' historical policy and scorer checkpoints, standalone SFT scripts, and benchmark media are outside this release.
 - Validation covers CLI argument handling, synthetic reward cases, and scoring replay from archived responses. Multi-GPU training and fresh benchmark generation remain unverified with this release.
-
-## Citation
-
-```bibtex
-@unpublished{lyu_video_aligner,
-  title  = {{Video-Aligner}: Reinforcing Video Reasoning with Consistency Rewards from Information Alignment},
-  author = {Lyu, Qiang and Ma, Yuan and Chen, Zicong and Cui, Jiahao and
-            Wang, Chongxiao and Liao, Yuanjun and Zhao, Ying and Wang, Weiqiang},
-  note   = {Manuscript}
-}
-```
 
 The code is available under the [Apache License 2.0](LICENSE). Upstream credits are recorded in [NOTICE](NOTICE).
 
