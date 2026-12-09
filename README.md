@@ -2,7 +2,17 @@
 
 Video-Aligner trains Qwen2.5-VL to reason consistently across an original video and a partially degraded view. It adds two rewards to GRPO. The answer reward measures whether the degraded view preserves enough correct answers across the group. The reasoning reward compares each eligible candidate with its corresponding reference response using a text-only similarity model.
 
-[Installation](#installation) · [Training](#training) · [Evaluation](#evaluation) · [Release scope](#release-scope)
+## Submission history
+
+### TCSVT Journal Submission
+
+**November 30, 2026.** We began preparing a submission to *TCSVT* and expect to complete the submission in December 2026.
+
+### AAAI 2026 Submission
+
+We submitted our work to AAAI 2026. The full-paper deadline was **August 2, 2025 (Beijing time; August 1, 2025 AoE)** ([AAAI-26 submission instructions](https://aaai.org/conference/aaai/aaai-26/submission-instructions/)).
+
+[Installation](#installation) · [Training](#training) · [Evaluation](#evaluation) · [Release scope](#release-scope) · [Submission history](#submission-history)
 
 ## Installation
 
@@ -69,19 +79,6 @@ The evaluator defaults to 32 frames and supports the 16-frame protocol via `--fr
 - Validation covers CLI argument handling, synthetic reward cases, and scoring replay from archived responses. Multi-GPU training and fresh benchmark generation remain unverified with this release.
 
 The code is available under the [Apache License 2.0](LICENSE). Upstream credits are recorded in [NOTICE](NOTICE).
-
-<details>
-<summary>Submission history</summary>
-
-### TCSVT Journal Submission
-
-**November 30, 2026.** We began preparing a submission to *TCSVT* and expect to complete the submission in December 2026.
-
-### AAAI 2026 Submission
-
-We submitted our work to AAAI 2026. The full-paper deadline was **August 2, 2025 (Beijing time; August 1, 2025 AoE)** ([AAAI-26 submission instructions](https://aaai.org/conference/aaai/aaai-26/submission-instructions/)).
-
-</details>
 
 ## Star History
 
