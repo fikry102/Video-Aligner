@@ -16,15 +16,15 @@ We submitted our work to AAAI 2026. The full-paper deadline was **August 2, 2025
 
 ## Installation
 
-Use Python 3.10 or 3.11 on Linux with NVIDIA CUDA. Install the training and evaluation dependencies together, or use the `inference` extra for evaluation only.
+This codebase requires Linux with NVIDIA CUDA and Python 3.10 or 3.11. Our experiments are conducted on 8 NVIDIA H20 GPUs. Install `.[train]` for full training and evaluation support, or `.[inference]` for evaluation only.
 
 ```bash
 git clone https://github.com/fikry102/Video-Aligner.git
 cd Video-Aligner
-python -m venv .venv
-source .venv/bin/activate
+conda create -n video-aligner python=3.10 -y
+conda activate video-aligner
 python -m pip install --upgrade pip
-python -m pip install -e '.[train]'
+python -m pip install -e '.[train]'  # or '.[inference]' for evaluation only
 python -m video_aligner.train --help
 python -m video_aligner.evaluate --help
 ```
